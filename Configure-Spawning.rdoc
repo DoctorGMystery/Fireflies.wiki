@@ -40,7 +40,7 @@ Here are 2 pools 1. plains biom, 2. every forest except cold forests
    "biomes": [
      [
        {
-        "type": "REGISTRY_NAME ",
+        "type": "REGISTRY_NAME",
         "negate": false,
         "value": "minecraft:plains"
       }
