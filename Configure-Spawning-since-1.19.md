@@ -3,9 +3,9 @@
 
 To edit the spawning Biomes of the firefly, go to the file 'firefly_spawns.json' in .minecraft/config/fireflies folder
 
-type: REGISTRY_NAME, BIOME_DICT, BIOME_CATEGORY  
-negate: true/false  
-value: minecraft:jungle(REGISTRY_NAME), forest(BIOME_DICT), savanna(BIOME_CATEGORY), ...
+type: REGISTRY_NAME, BIOME_TAG
+negate: true/false
+value: minecraft:jungle(REGISTRY_NAME), minecraft:IS_DEEP_OCEAN(BIOME_TAG (minecraft)), ...
 
 ## REGISTRY_NAME 
  'modid':'biomename'
