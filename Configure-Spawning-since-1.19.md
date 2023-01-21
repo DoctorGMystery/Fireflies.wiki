@@ -1,5 +1,5 @@
-=== !!!IMPORTANT!!!
-((* IF YOU HAVE EVER USED THE MOD IN A LOWER VERSION BEFORE YOU HAVE TO DELET THE 'firefly_spawns.json' MANUALY, START MINECRAFT WITH THE MOD AGAIN AND THAN THE FILE WILL RECREATE ITSELF, OTHERWISE THE FIREFLIES WILL NOT SPAWN!!! *))
+###  !!!IMPORTANT!!!
+**IF YOU HAVE EVER USED THE MOD IN A LOWER VERSION BEFORE YOU HAVE TO DELET THE 'firefly_spawns.json' MANUALY, START MINECRAFT WITH THE MOD AGAIN AND THAN THE FILE WILL RECREATE ITSELF, OTHERWISE THE FIREFLIES WILL NOT SPAWN!!!**
 
 To edit the spawning Biomes of the firefly, go to the file 'firefly_spawns.json' in .minecraft/config/fireflies folder
 
@@ -7,10 +7,10 @@ type: REGISTRY_NAME, BIOME_DICT, BIOME_CATEGORY
 negate: true/false  
 value: minecraft:jungle(REGISTRY_NAME), forest(BIOME_DICT), savanna(BIOME_CATEGORY), ...
 
-== REGISTRY_NAME 
+## REGISTRY_NAME 
  'modid':'biomename'
 
-== BIOME TAG
+## BIOME TAG
 there are two types of biome tag with vanilla forge: forge and minecraft biome tags
 to call a biome tag of the minecraft type just use: 
  "minecraft:'biome-tag-name'"
@@ -129,24 +129,24 @@ all forge biome tags (Last updated 1.19):
  IS_SLOPE
  IS_MOUNTAIN
 
-== negate
+## negate
 they DONT spawn in this Biome
 
-== Pools:
+## Pools:
 You can understand a pool with a layer system for example:  
 you want the firefly to spawn in every cold forest, so you write
-    [
-      {
-        "type": "BIOME_DICT",
-        "negate": false,
-        "value": "forest"
-      },
-      {
-        "type": "BIOME_DICT",
-        "negate": false,
-        "value": "cold"
-      }
-    ]
+`    [`
+      `{`
+        `"type": "BIOME_DICT",`
+        `"negate": false,`
+        `"value": "forest"`
+      `},`
+      `{`
+        `"type": "BIOME_DICT",`
+        `"negate": false,`
+        `"value": "cold"`
+      `}`
+    `]`
 
 also you can make them dont spawn there:
       ....
