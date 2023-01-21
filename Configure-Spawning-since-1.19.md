@@ -150,13 +150,16 @@ you want the firefly to spawn in every cold forest, so you write
 ]
 ```
 also you can make them dont spawn there:
+```
       ....
         "negate": true,
         "value": "cold"
       ...
+```
 
 Pools are seperated with [ ]  
 Here are 2 pools 1. plains biom, 2. every forest except cold forests
+```
  {
    "biomes": [
      [
@@ -180,3 +183,4 @@ Here are 2 pools 1. plains biom, 2. every forest except cold forests
      ]
    ]
  }
+```
