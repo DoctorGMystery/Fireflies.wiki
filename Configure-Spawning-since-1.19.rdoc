@@ -9,8 +9,10 @@ value: minecraft:jungle(REGISTRY_NAME), forest(BIOME_DICT), savanna(BIOME_CATEGO
 
 == BIOME TAG
 there are two types of biome tag with vanilla forge: forge and minecraft biome tags
- to call a biome tag of the minecraft type just write "minecraft:'biome-tag-name'"
-to call a biome tag of the forge type just write "forge:'biome-tag-name'"
+to call a biome tag of the minecraft type just use: 
+ "minecraft:'biome-tag-name'"
+to call a biome tag of the forge type just use: 
+ "forge:'biome-tag-name'"
 
 == negate
 they DONT spawn in this Biome
