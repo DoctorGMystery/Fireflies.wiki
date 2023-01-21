@@ -166,27 +166,27 @@ also you can make them dont spawn there:
 Pools are seperated with [ ]  
 Here are 2 pools 1. plains biom, 2. every forest except cold forests
 ```
- {
-   "biomes": [
-     [
-       {
-        "type": "REGISTRY_NAME",
-        "negate": false,
-        "value": "minecraft:plains"
-      }
-    ],
+{
+  "biomes": [
     [
       {
-        "type": "BIOME_DICT",
-        "negate": false,
-        "value": "forest"
-      },
-      {
-        "type": "BIOME_DICT",
-        "negate": true,
-        "value": "cold"
-       }
-     ]
-   ]
- }
+       "type": "REGISTRY_NAME",
+       "negate": false,
+       "value": "minecraft:plains"
+     }
+   ],
+   [
+     {
+       "type": "BIOME_DICT",
+       "negate": false,
+       "value": "forest"
+     },
+     {
+       "type": "BIOME_DICT",
+       "negate": true,
+       "value": "cold"
+      }
+    ]
+  ]
+}
 ```
