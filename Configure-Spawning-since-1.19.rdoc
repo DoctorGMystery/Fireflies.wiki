@@ -5,13 +5,12 @@ negate: true/false
 value: minecraft:jungle(REGISTRY_NAME), forest(BIOME_DICT), savanna(BIOME_CATEGORY), ...
 
 == REGISTRY_NAME 
-'modid':'biomename'
+(({'modid':'biomename'}))
 
-== BIOME_DICT 
-hot | cold | sparse | dense | wet | DRY | savanna | coniferous | jungle | spooky | dead | lush | mushroom | magical | rare | plateau | modified | ocean | river | water | mesa| forest | plains | mountain | hills | swamp | sandy | snowy | wasteland | beach | viod | overworld | nether | end
-
-== BIOME_CATEGORY 
-taiga | extreme_hills | jungle | mesa | plains | savanna | icy | the_end | beach | forest | ocean | desert | river | swamp | mushroom | nether | rain | snow | frozen
+== BIOME TAG
+there are two types of biome tag with vanilla forge: forge and minecraft biome tags
+to call a biome tag of the minecraft type just write (({"minecraft:'biome-tag-name'"}))
+to call a biome tag of the forge type just write (({"forge:'biome-tag-name'"}))
 
 == negate
 they DONT spawn in this Biome
