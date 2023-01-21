@@ -16,13 +16,13 @@ to call a biome tag of the forge type just use:
 
 all minecraft biome tags:
  IS_DEEP_OCEAN
-IS_OCEAN
-IS_BEACH
-IS_RIVER
-IS_MOUNTAIN
-IS_BADLANDS
-IS_HILL
-IS_TAIGA
+ IS_OCEAN
+ IS_BEACH
+ IS_RIVER
+ IS_MOUNTAIN
+ IS_BADLANDS
+ IS_HILL
+ IS_TAIGA
 IS_JUNGLE
 IS_FOREST
 IS_SAVANNA
