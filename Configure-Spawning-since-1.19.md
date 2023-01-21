@@ -137,16 +137,16 @@ You can understand a pool with a layer system for example:
 you want the firefly to spawn in every cold forest, so you write
 ```
 [
-{
-"type": "BIOME_DICT",
-"negate": false,
-"value": "forest"
-},
-{
-"type": "BIOME_DICT",
-"negate": false,
-"value": "cold"
-}
+  {
+    "type": "BIOME_DICT",
+    "negate": false,
+    "value": "forest"
+  },
+  {
+    "type": "BIOME_DICT",
+    "negate": false,
+    "value": "cold"
+  }
 ]
 ```
 also you can make them dont spawn there:
