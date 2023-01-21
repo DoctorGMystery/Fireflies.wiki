@@ -5,7 +5,7 @@ negate: true/false
 value: minecraft:jungle(REGISTRY_NAME), forest(BIOME_DICT), savanna(BIOME_CATEGORY), ...
 
 == REGISTRY_NAME 
-'modid':'biomename'
+ 'modid':'biomename'
 
 == BIOME TAG
 there are two types of biome tag with vanilla forge: forge and minecraft biome tags
