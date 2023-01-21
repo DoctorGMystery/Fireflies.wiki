@@ -18,6 +18,7 @@ to call a biome tag of the forge type just use:
  "forge:'biome-tag-name'"
 
 all minecraft biome tags (Last updated 1.19):
+```
  IS_DEEP_OCEAN
  IS_OCEAN
  IS_BEACH
@@ -82,8 +83,10 @@ all minecraft biome tags (Last updated 1.19):
  POLAR_BEARS_SPAWN_ON_ALTERNATE_BLOCKS
  MORE_FREQUENT_DROWNED_SPAWNS
  ALLOWS_SURFACE_SLIME_SPAWNS
+```
 
 all forge biome tags (Last updated 1.19):
+```
  IS_HOT
  IS_HOT_OVERWORLD
  IS_HOT_NETHER
@@ -128,6 +131,7 @@ all forge biome tags (Last updated 1.19):
  IS_PEAK
  IS_SLOPE
  IS_MOUNTAIN
+```
 
 ## negate
 they DONT spawn in this Biome
