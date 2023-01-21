@@ -1,3 +1,6 @@
+=== !!!IMPORTANT!!!
+((*IF YOU HAVE EVER USED THE MOD IN A LOWER VERSION BEFORE YOU HAVE TO DELET THE 'firefly_spawns.json' MANUALY, START MINECRAFT WITH THE MOD AGAIN AND THAN THE FILE WILL RECREATE ITSELF, OTHERWISE THE FIREFLIES WILL NOT SPAWN!!!*))
+
 To edit the spawning Biomes of the firefly, go to the file 'firefly_spawns.json' in .minecraft/config/fireflies folder
 
 type: REGISTRY_NAME, BIOME_DICT, BIOME_CATEGORY  
